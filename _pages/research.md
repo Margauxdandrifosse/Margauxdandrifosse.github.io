@@ -17,6 +17,6 @@ The project combines a large-N analysis based on newly collected data on interna
 <span style="color:orange">
 *[The (In)visible Courts: Disaggregating the Impact of International Criminal Justice During Ongoing Conflicts
 Margaux Dandrifosse
-*International Peacekeeping*, pp. 1–43.
+International Peacekeeping, pp. 1–43.
 Article.](https://www.tandfonline.com/doi/full/10.1080/13533312.2026.2752178/)*
 </span>
