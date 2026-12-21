@@ -23,7 +23,7 @@ repository               : "margaux0208/margaux0208.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "images/Picture_Margaux.jpg"
+  avatar           : "Picture_Margaux.jpg"
   name             : "Margaux Dandrifosse"
   pronouns         : "she/her"  
   bio              : "PhD Candidate in Political Science, Peace and Conflict Studies"
