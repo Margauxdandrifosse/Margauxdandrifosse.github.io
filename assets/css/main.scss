@@ -36,3 +36,27 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* ==========================================
+   MARGAUX'S NAME - TERRACOTTA
+   ========================================== */
+
+/* Light theme */
+html:not([data-theme="dark"]) .masthead__menu .site-title {
+    color: #A6533C !important;
+}
+
+/* Dark theme */
+html[data-theme="dark"] .masthead__menu .site-title {
+    color: #E5A080 !important;
+}
+
+/* Hover - Light theme */
+html:not([data-theme="dark"]) .masthead__menu .site-title:hover {
+    color: #C47A5A !important;
+}
+
+/* Hover - Dark theme */
+html[data-theme="dark"] .masthead__menu .site-title:hover {
+    color: #F0B99A !important;
+}
