@@ -41,32 +41,12 @@
    MARGAUX'S NAME - TERRACOTTA
    ========================================== */
 
-/* Light theme */
-html:not([data-theme="dark"]) .masthead__menu .site-title {
+/* Light Sunrise theme */
+html:not([data-theme="dark"]) .author__content h3.author__name {
     color: #A6533C !important;
 }
 
-/* Dark theme */
-html[data-theme="dark"] .masthead__menu .site-title {
-    color: #E5A080 !important;
-}
-
-/* Hover - Light theme */
-html:not([data-theme="dark"]) .masthead__menu .site-title:hover {
-    color: #C47A5A !important;
-}
-
-/* Hover - Dark theme */
-html[data-theme="dark"] .masthead__menu .site-title:hover {
-    color: #F0B99A !important;
-}
-
-/* Light theme */
-html:not([data-theme="dark"]) .author__name {
-    color: #A6533C !important;
-}
-
-/* Dark theme */
-html[data-theme="dark"] .author__name {
+/* Dark Sunrise theme */
+html[data-theme="dark"] .author__content h3.author__name {
     color: #E5A080 !important;
 }
