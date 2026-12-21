@@ -1,30 +1,31 @@
 /* ==========================================================================
    SUNRISE THEME - LIGHT VERSION
+   CUSTOMIZED: TERRACOTTA & SAND
    ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #fc3a52;
+$primary-color              : #A6533C;
 $dark-primary-color         : mix(#000, $primary-color, 40%);
 $darker-primary-color       : mix(#000, $primary-color, 60%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
 $lighter-primary-color      : mix(#fff, $primary-color, 90%);
-$background                 : #e8d5b7;
-$background-light           : mix(#fff, $background, 20%);
-$background-lighter        : #ffffff;
-$text                      : #000000;
-$text-muted                : #0e2431;
-$link                      : mix(#000, $primary-color, 10%);
-$link-dark                 : mix(#000, $link, 25%);
-$link-light                : mix(#fff, $link, 25%);
-$footer                    : #f9b248;
-$border                    : mix(#000, $background, 20%);
-$border-dark               : mix(#000, $background, 30%);
+$background                 : #FAF6EF;
+$background-light           : #F0E8DC;
+$background-lighter        : #FFFCF8;
+$text                      :  #443A35;
+$text-muted                : #796D63;
+$link                      : #A6533C;
+$link-dark                 : #89513F;
+$link-light                : #C47A5A;
+$footer                    : #F0E8DC;
+$border                    : #D9C5A5;
+$border-dark               : #C5AD8C;
 
 /* Color codes used for the site */
 $danger-color               : #cc6666;
 $info-color                 : #81a2be;
-$notice-color               : #de935f;
-$success-color              : #b5bd68;
-$warning-color              : #f0c674;
+$notice-color               : #C47A5A;
+$success-color              : #829B87;
+$warning-color              : #C5A779;
 
 /* Other basic settings for the template */
 $border-radius              : 4px;
@@ -49,8 +50,8 @@ $sidebar-screen-min-width   : 1024px;
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-light};
     --global-link-color-visited         : #{$link-dark};
-    --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$text-muted};
+    --global-masthead-link-color        : #{$primary-color};
+    --global-masthead-link-color-hover  : #{$link-light};
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$text-muted};
     --global-thead-color                : #{$background-light};
