@@ -60,3 +60,13 @@ html:not([data-theme="dark"]) .masthead__menu .site-title:hover {
 html[data-theme="dark"] .masthead__menu .site-title:hover {
     color: #F0B99A !important;
 }
+
+/* Light theme */
+html:not([data-theme="dark"]) .author__name {
+    color: #A6533C !important;
+}
+
+/* Dark theme */
+html[data-theme="dark"] .author__name {
+    color: #E5A080 !important;
+}
