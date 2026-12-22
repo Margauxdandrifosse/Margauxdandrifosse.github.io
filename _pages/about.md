@@ -1,13 +1,13 @@
 ---
 permalink: /
-title: "About me"
+title: "About"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a PhD candidate in Political Science at Lund University. I am actively working towards becoming a relevant early-career researcher in the field of civil wars and political violence, highly passionate, and interested in spatial analyses and mapping the dynamics of violence during conflicts. I am particularly interested in producing policy relevant research.
+I am a PhD candidate in Political Science at Lund University with previous work experience in organizations such as International Crisis Group and the UNODC. As an early-career researcher in the field of civil wars and political violence, I am interested in producing policy relevant research including spatial analyses and mapping the dynamics of violence during conflicts. I am working on topics including international criminal justice, natural resources, and state strategies of repression and violence during conflicts. 
 
 ## Contact
 
